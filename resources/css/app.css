@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        background-color: #fafafa;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+}
+
+@layer utilities {
+    /* Glassmorphism Styles */
+    .glass-card {
+        background: rgba(255, 255, 255, 0.9);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.015);
+    }
+    
+    .glass-card-dark {
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    }
+
+    .glass-nav {
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-b: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .glass-sidebar {
+        background: linear-gradient(180deg, #11141a 0%, #171b22 100%);
+        border-right: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    /* Tenity Inspired High-End Gradients */
+    .bg-mesh-warm {
+        background: radial-gradient(circle at 10% 20%, rgba(154, 56, 69, 0.03) 0%, transparent 50%),
+                    radial-gradient(circle at 90% 80%, rgba(30, 41, 59, 0.02) 0%, transparent 50%),
+                    #fafafa;
+    }
+
+    .bg-mesh-dark {
+        background: radial-gradient(circle at 10% 20%, rgba(154, 56, 69, 0.12) 0%, transparent 60%),
+                    radial-gradient(circle at 80% 80%, rgba(15, 23, 42, 0.3) 0%, transparent 60%),
+                    #090b0e;
+    }
+
+    /* Stiletto Red Gradient */
+    .text-gradient-stiletto {
+        background: linear-gradient(135deg, #9a3845 0%, #7f2c37 50%, #68212a 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .bg-stiletto-gradient {
+        background: linear-gradient(135deg, #9a3845 0%, #7f2c37 100%);
+    }
+
+    /* Modern animations */
+    @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-8px); }
+    }
+
+    .animate-float {
+        animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes pulse-slow {
+        0%, 100% { transform: scale(1); opacity: 0.8; }
+        50% { transform: scale(1.03); opacity: 1; }
+    }
+
+    .animate-pulse-slow {
+        animation: pulse-slow 8s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    }
+
+    /* Premium Button Hover effects */
+    .hover-trigger .hover-target {
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .hover-trigger:hover .hover-target {
+        transform: translateX(4px);
+    }
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(154, 56, 69, 0.2);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(154, 56, 69, 0.4);
+}
+
