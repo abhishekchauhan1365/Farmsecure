@@ -6,7 +6,7 @@
     <title>Policy Certificate #{{ $policy->id }}</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; color: #1a1a2e; background: #fff; font-size: 13px; line-height: 1.5; }
+        body { font-family: 'DejaVu Sans', sans-serif; color: #1a1a2e; background: #fff; font-size: 13px; line-height: 1.5; }
 
         .page { padding: 50px 60px; max-width: 800px; margin: 0 auto; position: relative; }
 
@@ -124,11 +124,11 @@
     {{-- Financial Box --}}
     <div class="financial-box">
         <div class="fin-item">
-            <div class="fin-num highlight">₹{{ number_format($policy->plan->coverage, 0) }}</div>
+            <div class="fin-num highlight">&#x20B9;{{ number_format($policy->plan->coverage, 0) }}</div>
             <div class="fin-label">Maximum Payout Coverage</div>
         </div>
         <div class="fin-item">
-            <div class="fin-num">₹{{ number_format($policy->plan->premium, 0) }}</div>
+            <div class="fin-num">&#x20B9;{{ number_format($policy->plan->premium, 0) }}</div>
             <div class="fin-label">Total Annual Premium</div>
         </div>
         <div class="fin-item">
